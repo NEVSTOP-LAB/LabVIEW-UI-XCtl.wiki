@@ -1,1 +1,5 @@
-Welcome to the LabVIEW-UI-XCtl wiki!
+使用说明
+-----------------
+
+1.	部分XControl 依赖OpenG
+2.	开发环境 LabVIEW 2014，高版本可以直接拷贝至开发目录使用。
